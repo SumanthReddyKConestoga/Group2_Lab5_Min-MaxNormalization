@@ -1,6 +1,5 @@
 
 
-```markdown
 # Lab 5 — Data Cleaning, Feature Engineering, and Outlier Detection (Python)
 
 ## Overview
@@ -174,19 +173,4 @@ By combining **feature engineering** with both **univariate and multivariate out
 
 ---
 
-````
-
----
-
-## ✅ Optional: `requirements.txt` (copy if you want)
-If you want, add a `requirements.txt` with:
-
-```txt
-numpy
-pandas
-plotly
-scikit-learn
-scipy
-notebook
-````
 
