@@ -47,13 +47,7 @@ Thumbs.db
 .env
 .env.*
 
-# ===============================
-# Data files (optional — uncomment if needed)
-# ===============================
-# data/
-# *.csv
-# *.xlsx
-# *.parquet
+#-----------------------------
 
 # ===============================
 # Model files / artifacts
